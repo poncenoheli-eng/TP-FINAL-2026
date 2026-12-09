@@ -1,16 +1,29 @@
-# React + Vite
+# WhatsApp Web · TP Final Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación de mensajería inspirada en WhatsApp Web, desarrollada como trabajo práctico de Frontend. Permite ver una lista de contactos, abrir sus conversaciones, consultar un perfil y enviar mensajes de prueba en la sesión actual.
 
-Currently, two official plugins are available:
+## Tecnologías
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React
+- React Router
+- Vite
+- CSS responsivo
 
-## React Compiler
+## Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Navegación entre inicio, conversaciones y perfil de contacto.
+- Lista de contactos compartida mediante Context.
+- Búsqueda de contactos por nombre.
+- Formulario controlado para enviar mensajes de prueba.
+- Diseño adaptable a pantallas chicas y grandes.
 
-## Expanding the ESLint configuration
+## Ejecutar el proyecto
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+## Dificultades
+
+El desafío principal es organizar la aplicación en componentes pequeños y compartir los contactos entre pantallas usando contextos y rutas.
