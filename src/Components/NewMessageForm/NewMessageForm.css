@@ -1,5 +1,7 @@
 .chat-form {
   display: flex;
+  flex: 0 0 auto;
+  align-items: center;
   gap: 8px;
   padding: 10px 12px;
   background-color: var(--panel-light);
@@ -28,4 +30,10 @@
 
 .chat-form button:hover {
   background-color: #6f2f4d;
+}
+
+@media (max-width: 767px) {
+  .chat-form {
+    padding-bottom: max(10px, env(safe-area-inset-bottom));
+  }
 }

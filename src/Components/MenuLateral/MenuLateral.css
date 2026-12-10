@@ -53,3 +53,20 @@
     border-right: 1px solid var(--line);
   }
 }
+
+@media (max-width: 767px) {
+  .menu {
+    z-index: 2;
+    align-items: center;
+    gap: 4px;
+    min-height: 64px;
+    padding: 6px 8px max(6px, env(safe-area-inset-bottom));
+  }
+
+  .menu-item {
+    flex: 1;
+    min-width: 0;
+    padding: 6px 4px;
+    font-size: 11px;
+  }
+}
