@@ -1,29 +1,5 @@
-# WhatsApp Web · TP Final Frontend
+TP Final
 
-Aplicación de mensajería inspirada en WhatsApp Web, desarrollada como trabajo práctico de Frontend. Permite ver una lista de contactos, abrir sus conversaciones, consultar un perfil y enviar mensajes de prueba en la sesión actual.
-
-## Tecnologías
-
-- React
-- React Router
-- Vite
-- CSS responsivo
-
-## Funcionalidades
-
-- Navegación entre inicio, conversaciones y perfil de contacto.
-- Lista de contactos compartida mediante Context.
-- Búsqueda de contactos por nombre.
-- Formulario controlado para enviar mensajes de prueba.
-- Diseño adaptable a pantallas chicas y grandes.
-
-## Ejecutar el proyecto
-
-```bash
-npm install
-npm run dev
-```
-
-## Dificultades
-
-El desafío principal es organizar la aplicación en componentes pequeños y compartir los contactos entre pantallas usando contextos y rutas.
+Para el trabajo hice una aplicación parecida a Wpp Web, con una lista de contactos, buscador y chats donde se pueden mandar mensajes. La hice con React y Vite, siguiendo lo que vimos en clase, y elegí usar blanco y rosa pastel para el diseño.
+Lo que más me costó fue entender cómo se conectan las rutas con los contextos. Para avanzar me apoyé en inteligencia artificial, pero traté de entender el código y cómo funcionaba cada parte.
+Como les comenté en clase, a fines de noviembre empecé a trabajar y las guardias sin descanso se me están haciendo pesadas. No pude dedicarle al trabajo todo el tiempo y el amor que me hubiera gustado, pero hice lo mejor que pude con el tiempo que tenía.

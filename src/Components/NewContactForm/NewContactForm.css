@@ -1,0 +1,56 @@
+.contacto-tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: calc(100% - 32px);
+  max-width: 420px;
+  margin: 48px auto;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 4px 18px rgba(75, 43, 60, 0.08);
+  color: #392c35;
+}
+
+.contacto-tarjeta h2 {
+  margin: 0;
+}
+
+.contacto-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contacto-form input {
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid var(--muted);
+  border-radius: 6px;
+  color: #392c35;
+  background: #fffafd;
+}
+
+.contacto-form button {
+  min-height: 44px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--pink-dark);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contacto-form button:hover {
+  background-color: #6f2f4d;
+}
+
+.aviso-error {
+  margin: 0;
+  padding: 10px;
+  border-radius: 6px;
+  background: var(--pink-soft);
+  color: #71334f;
+}

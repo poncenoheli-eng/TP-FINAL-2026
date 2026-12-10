@@ -1,0 +1,64 @@
+.perfil {
+  width: 100%;
+  max-width: 700px;
+  min-height: 100%;
+  margin: 0 auto;
+  background-color: #fff;
+}
+
+.perfil-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 16px;
+  background-color: var(--panel-light);
+  color: #392c35;
+}
+
+.perfil-header h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.perfil-volver {
+  color: var(--pink-dark);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.perfil-tarjeta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 32px 16px;
+  text-align: center;
+}
+
+.perfil-tarjeta h2,
+.perfil-tarjeta p {
+  overflow-wrap: anywhere;
+}
+
+.perfil-tarjeta h3 {
+  margin: 16px 0 0;
+  color: var(--pink-dark);
+  font-size: 16px;
+}
+
+.perfil-conexion {
+  color: var(--muted);
+}
+
+.perfil-estado {
+  color: #392c35;
+  font-style: italic;
+}
+
+.avatar-grande {
+  width: 100px;
+  height: 100px;
+  flex-basis: 100px;
+  font-size: 32px;
+}

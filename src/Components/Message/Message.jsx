@@ -1,10 +1,33 @@
+import React from 'react'
+import './Message.css'
+
 export default function Message(props) {
-  const isMine = props.message.autor === 'YO'
+  const mensaje = props.mensaje
+
+  let clase_burbuja = 'burbuja'
+  let tilde = ''
+  let clase_tilde = 'tilde'
+
+  if (mensaje.autor === 'YO') {
+    clase_burbuja = 'burbuja burbuja-yo'
+
+    if (mensaje.estado === 'VISTO') {
+      tilde = '✓✓'
+      clase_tilde = 'tilde tilde-visto'
+    } else if (mensaje.estado === 'RECIBIDO') {
+      tilde = '✓✓'
+    } else {
+      tilde = '✓'
+    }
+  }
 
   return (
-    <article className={isMine ? 'message message-mine' : 'message message-theirs'}>
-      <p>{props.message.contenido}</p>
-      <small>{props.message.fecha} · {props.message.estado}</small>
-    </article>
+    <div className={clase_burbuja}>
+      <p className='burbuja-texto'>{mensaje.contenido}</p>
+      <span className='burbuja-datos'>
+        {mensaje.fecha} <span className={clase_tilde} aria-hidden='true'>{tilde}</span>
+        <span className='solo-lector'>{mensaje.estado}</span>
+      </span>
+    </div>
   )
 }

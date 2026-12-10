@@ -1,0 +1,13 @@
+.contactos {
+  flex: 1;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contactos-vacio {
+  padding: 24px 16px;
+  color: var(--muted);
+  text-align: center;
+}

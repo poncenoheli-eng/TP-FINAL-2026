@@ -1,13 +1,43 @@
+import React, { useContext } from 'react'
 import { Link } from 'react-router'
+import { ContactContext } from '../../Context/ContactContext'
+import './ContactItem.css'
 
 export default function ContactItem(props) {
+  const contact = props.contact
+  let ultimo_mensaje = 'Todavía no hay mensajes'
+
+  if (contact.mensajes.length > 0) {
+    ultimo_mensaje = contact.mensajes[contact.mensajes.length - 1].contenido
+  }
+
+  const contactContextValues = useContext(ContactContext)
+
+  function manejarClickContacto() {
+    contactContextValues.markAsRead(contact.id)
+  }
+
   return (
-    <Link className="contact-item" to={'/contact/' + props.contact.id}>
-      <div className="avatar">{props.contact.nombre[0]}</div>
-      <div className="contact-item-copy">
-        <div className="contact-item-top"><strong>{props.contact.nombre}</strong><small>{props.contact.ultima_conexion}</small></div>
-        <p>{props.lastMessage}</p>
-      </div>
-    </Link>
+    <li>
+      <Link to={'/contact/' + contact.id} className='contacto' onClick={manejarClickContacto}>
+        <span className='avatar' aria-hidden='true'>{contact.nombre[0]}</span>
+        <span className='contacto-info'>
+          <span className='contacto-fila'>
+            <span className='contacto-nombre'>{contact.nombre}</span>
+            <span className='contacto-hora'>{contact.ultima_conexion}</span>
+          </span>
+          <span className='contacto-fila'>
+            <span className='contacto-ultimo'>{ultimo_mensaje}</span>
+            {
+              contact.mensajes_no_leidos > 0
+              &&
+              <span className='contacto-no-leidos' aria-label={contact.mensajes_no_leidos + ' sin leer'}>
+                {contact.mensajes_no_leidos}
+              </span>
+            }
+          </span>
+        </span>
+      </Link>
+    </li>
   )
 }

@@ -1,21 +1,22 @@
-import { useContext } from 'react'
-import { ContactContext } from '../../Context/ContactContext'
+import React, { useContext } from 'react'
+import { Link } from 'react-router'
+import { ContactDetailContext } from '../../Context/ContactDetailContext'
+import './ContactHeader.css'
 
 export default function ContactHeader() {
-  const result = useContext(ContactContext)
+  const contactDetailContextValues = useContext(ContactDetailContext)
+  const contact = contactDetailContextValues.contact_selected
 
   return (
-    <div className="contact-header">
-      <h1>Chats</h1>
-      <label className="search-label" htmlFor="contact-search">Buscar un chat o iniciar uno nuevo</label>
-      <input
-        id="contact-search"
-        type="search"
-        value={result.searchText}
-        onChange={function (event) { result.setSearchText(event.target.value) }}
-        placeholder="Buscar un chat o iniciar uno nuevo"
-      />
-      <div className="chat-filters"><span>Todos</span><span>No leídos</span><span>Favoritos</span></div>
-    </div>
+    <header className='chat-header'>
+      <Link to={'/'} className='chat-volver'>← Chats</Link>
+      <Link to={'/contact/' + contact.id + '/profile'} className='chat-contacto'>
+        <span className='avatar' aria-hidden='true'>{contact.nombre[0]}</span>
+        <span>
+          <span className='chat-nombre'>{contact.nombre}</span>
+          <span className='chat-conexion'>Últ. conexión: {contact.ultima_conexion}</span>
+        </span>
+      </Link>
+    </header>
   )
 }

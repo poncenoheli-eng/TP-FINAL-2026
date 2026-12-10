@@ -1,27 +1,38 @@
-import { useContext, useState } from 'react'
+import React, { useContext } from 'react'
+import { ContactDetailContext } from '../../Context/ContactDetailContext'
 import { ContactContext } from '../../Context/ContactContext'
+import './NewMessageForm.css'
 
-export default function NewMessageForm(props) {
+export default function NewMessageForm() {
+  const contactDetailContextValues = useContext(ContactDetailContext)
   const contactContextValues = useContext(ContactContext)
-  const [content, setContent] = useState('')
+  const contact = contactDetailContextValues.contact_selected
 
-  function manejarCambio(event) {
-    setContent(event.target.value)
-  }
-
-  function manejarEnvio(event) {
+  function manejarEnvioMensaje(event) {
     event.preventDefault()
-    if (content !== '') {
-      contactContextValues.addMessage(props.contactId, content)
-      setContent('')
+
+    const form = event.target
+    const contenido = form.mensaje.value
+
+    if (contenido === '') {
+      return
     }
+
+    contactContextValues.addNewMessage(contact.id, contenido)
+    form.mensaje.value = ''
   }
 
   return (
-    <form className="new-message-form" onSubmit={manejarEnvio}>
-      <label className="search-label" htmlFor="new-message">Escribí un mensaje</label>
-      <input id="new-message" name="content" value={content} onChange={manejarCambio} placeholder="Escribí un mensaje" />
-      <button type="submit" aria-label="Enviar mensaje">➤</button>
+    <form className='chat-form' onSubmit={manejarEnvioMensaje}>
+      <label htmlFor='mensaje' className='solo-lector'>Escribí un mensaje</label>
+      <input
+        type='text'
+        id='mensaje'
+        name='mensaje'
+        placeholder='Escribí un mensaje'
+        autoComplete='off'
+      />
+      <button type='submit'>Enviar</button>
     </form>
   )
 }

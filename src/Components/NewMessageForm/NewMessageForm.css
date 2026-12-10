@@ -1,0 +1,31 @@
+.chat-form {
+  display: flex;
+  gap: 8px;
+  padding: 10px 12px;
+  background-color: var(--panel-light);
+}
+
+.chat-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background-color: #fff;
+  color: #392c35;
+}
+
+.chat-form button {
+  min-height: 44px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--pink-dark);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.chat-form button:hover {
+  background-color: #6f2f4d;
+}
