@@ -20,7 +20,7 @@
 
 @media (min-width: 1500px) {
   .app-shell {
-    grid-template-columns: 72px minmax(340px, 430px) minmax(0, 1fr);
+    grid-template-columns: 64px minmax(380px, 560px) minmax(0, 1fr);
   }
 }
 
@@ -49,11 +49,11 @@
     grid-row: 1;
   }
 
-  .app-shell:has(.chat, .perfil, .nuevo-contacto) .sidebar {
+  .app-shell:has(.chat, .perfil, .nuevo-contacto, .seccion-en-proceso) .sidebar {
     display: none;
   }
 
-  .app-shell:has(.chat, .perfil, .nuevo-contacto) .conversation {
+  .app-shell:has(.chat, .perfil, .nuevo-contacto, .seccion-en-proceso) .conversation {
     display: flex;
     grid-column: 1;
   }

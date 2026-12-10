@@ -23,6 +23,23 @@
   font-size: 18px;
 }
 
+.sidebar-agregar {
+  display: grid;
+  flex: 0 0 36px;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  margin-left: auto;
+  border-radius: 50%;
+  background: var(--pink);
+  color: #fff;
+  font-size: 26px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.sidebar-agregar:hover { background: var(--pink-dark); }
+
 .sidebar-logo {
   width: 32px;
   height: 32px;

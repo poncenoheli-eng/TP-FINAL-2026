@@ -1,6 +1,7 @@
 import React, { useContext, useState } from 'react'
 import { ContactContext } from '../../Context/ContactContext'
 import ContactList from '../ContactList/ContactList'
+import { Link } from 'react-router'
 import whatsappLogo from '../../assets/Whatsapp app icon Pink glass.jpg'
 import './Sidebar.css'
 
@@ -22,6 +23,7 @@ export default function Sidebar() {
       <header className='sidebar-header'>
         <img className='sidebar-logo' src={whatsappLogo} alt='' />
         <h1 className='sidebar-titulo'>WhatsApp Web</h1>
+        <Link to='/new-contact' className='sidebar-agregar' aria-label='Agregar contacto' title='Agregar contacto'>+</Link>
         {
           total_no_leidos > 0
           &&

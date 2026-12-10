@@ -7,14 +7,13 @@
   background-color: #fff1f7;
 }
 
-.menu-oculto-celular {
-  display: none;
-}
+.menu-oculto-celular { display: none; }
 
 .menu-item {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   gap: 2px;
   min-width: 64px;
   padding: 4px 8px;
@@ -25,10 +24,7 @@
   text-decoration: none;
 }
 
-.menu-item:hover {
-  background-color: #f7dce8;
-  color: #392c35;
-}
+.menu-item:hover { background-color: #f7dce8; color: #392c35; }
 
 .menu-icono {
   width: 24px;
@@ -40,33 +36,67 @@
   stroke-linejoin: round;
 }
 
+.menu-separador { display: none; }
+.menu-ia { color: #a35de0; }
+.menu-perfil .menu-icono { fill: #f2c9da; }
+
 @media (min-width: 768px) {
   .menu,
   .menu-oculto-celular {
     display: flex;
     flex-direction: column;
+    align-items: center;
     justify-content: flex-start;
     gap: 8px;
     order: 0;
+    width: 64px;
+    min-width: 64px;
+    height: 100%;
     padding: 12px 4px;
     border-top: none;
     border-right: 1px solid var(--line);
+    background-color: #fff5f9;
   }
+
+  .menu-item {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    min-width: 48px;
+    height: 48px;
+    padding: 0;
+    border-radius: 50%;
+    color: #705d68;
+  }
+
+  .menu-item span { display: none; }
+  .menu-item:first-child { color: #873d60; background-color: #f9e1eb; }
+  .menu-item:hover { color: #873d60; background-color: #f7dce8; }
+  .menu-ia { color: #a35de0; }
+  .menu-ia:hover { color: #8a3cc4; }
+
+  .menu-separador {
+    display: block;
+    width: 40px;
+    height: 1px;
+    margin: 8px 0;
+    background: var(--line);
+  }
+
+  .menu-perfil { margin-top: auto; }
 }
 
 @media (max-width: 767px) {
   .menu {
     z-index: 2;
     align-items: center;
+    justify-content: flex-start;
     gap: 4px;
     min-height: 64px;
+    overflow-x: auto;
     padding: 6px 8px max(6px, env(safe-area-inset-bottom));
   }
 
-  .menu-item {
-    flex: 1;
-    min-width: 0;
-    padding: 6px 4px;
-    font-size: 11px;
-  }
+  .menu-item { flex: 0 0 64px; min-width: 64px; padding: 6px 4px; font-size: 10px; }
+  .menu-separador { display: none; }
 }

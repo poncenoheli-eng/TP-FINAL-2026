@@ -7,6 +7,7 @@ import ContactDetailScreen from './Screens/ContactDetailScreen/ContactDetailScre
 import ContactProfileScreen from './Screens/ContactProfileScreen/ContactProfileScreen'
 import NewContactScreen from './Screens/NewContactScreen/NewContactScreen'
 import NotContactSelected from './Components/NotContactSelected/NotContactSelected'
+import WorkInProgressScreen from './Screens/WorkInProgressScreen/WorkInProgressScreen'
 import { ContactDetailContextProvider } from './Context/ContactDetailContext'
 
 export default function App() {
@@ -16,6 +17,7 @@ export default function App() {
         <Route index element={<NotContactSelected />} />
         <Route path='home' element={<NotContactSelected />} />
         <Route path='new-contact' element={<NewContactScreen />} />
+        <Route path='feature/:feature_id' element={<WorkInProgressScreen />} />
 
         <Route element={<ContactDetailContextProvider />}>
           <Route
