@@ -1,6 +1,13 @@
+import fotoMiia from '../assets/contactos/miia.jpg'
+import fotoOshiito from '../assets/contactos/oshiito.jpg'
+import fotoLautii from '../assets/contactos/lautii.png'
+import fotoWey from '../assets/contactos/wey.jpg'
+import fotoLupita from '../assets/contactos/lupita.jpg'
+
 export const initialContactState = [
   {
     nombre: 'Miia',
+    foto: fotoMiia,
     mensajes_no_leidos: 0,
     id: 1,
     ultima_conexion: 'Hoy 12:30',
@@ -31,6 +38,7 @@ export const initialContactState = [
   },
   {
     nombre: 'oSHiiTo',
+    foto: fotoOshiito,
     mensajes_no_leidos: 0,
     id: 2,
     ultima_conexion: 'Hoy 11:00',
@@ -61,6 +69,7 @@ export const initialContactState = [
   },
   {
     nombre: 'LauTii',
+    foto: fotoLautii,
     mensajes_no_leidos: 1,
     id: 3,
     ultima_conexion: 'Hoy 12:10',
@@ -91,6 +100,7 @@ export const initialContactState = [
   },
   {
     nombre: 'Wey',
+    foto: fotoWey,
     mensajes_no_leidos: 1,
     id: 4,
     ultima_conexion: 'Hoy 06:45',
@@ -121,6 +131,7 @@ export const initialContactState = [
   },
   {
     nombre: 'LuPiiTa PeRRiiHiija',
+    foto: fotoLupita,
     mensajes_no_leidos: 1,
     id: 5,
     ultima_conexion: '26 de Septiembre, 10:02',

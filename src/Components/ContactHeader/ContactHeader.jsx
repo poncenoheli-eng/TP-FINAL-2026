@@ -11,7 +11,9 @@ export default function ContactHeader() {
     <header className='chat-header'>
       <Link to={'/'} className='chat-volver'>← Chats</Link>
       <Link to={'/contact/' + contact.id + '/profile'} className='chat-contacto'>
-        <span className='avatar' aria-hidden='true'>{contact.nombre[0]}</span>
+        {contact.foto
+          ? <img className='avatar' src={contact.foto} alt='' aria-hidden='true' />
+          : <span className='avatar' aria-hidden='true'>{contact.nombre[0]}</span>}
         <span>
           <span className='chat-nombre'>{contact.nombre}</span>
           <span className='chat-conexion'>Últ. conexión: {contact.ultima_conexion}</span>

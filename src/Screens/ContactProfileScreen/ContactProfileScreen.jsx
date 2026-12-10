@@ -23,7 +23,9 @@ export default function ContactProfileScreen() {
         <h1>Info. del contacto</h1>
       </header>
       <main className='perfil-tarjeta'>
-        <span className='avatar avatar-grande' aria-hidden='true'>{contact.nombre[0]}</span>
+        {contact.foto
+          ? <img className='avatar avatar-grande' src={contact.foto} alt='' aria-hidden='true' />
+          : <span className='avatar avatar-grande' aria-hidden='true'>{contact.nombre[0]}</span>}
         <h2>{contact.nombre}</h2>
         <p className='perfil-conexion'>Últ. conexión: {contact.ultima_conexion}</p>
         <h3>Info.</h3>

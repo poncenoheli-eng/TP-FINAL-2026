@@ -20,7 +20,9 @@ export default function ContactItem(props) {
   return (
     <li>
       <Link to={'/contact/' + contact.id} className='contacto' onClick={manejarClickContacto}>
-        <span className='avatar' aria-hidden='true'>{contact.nombre[0]}</span>
+        {contact.foto
+          ? <img className='avatar' src={contact.foto} alt='' aria-hidden='true' />
+          : <span className='avatar' aria-hidden='true'>{contact.nombre[0]}</span>}
         <span className='contacto-info'>
           <span className='contacto-fila'>
             <span className='contacto-nombre'>{contact.nombre}</span>

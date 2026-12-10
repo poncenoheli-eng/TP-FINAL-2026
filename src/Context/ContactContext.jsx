@@ -6,7 +6,22 @@ export const ContactContext = createContext()
 function obtenerContactosIniciales() {
   const contactosGuardados = localStorage.getItem('contacts')
   if (contactosGuardados !== null) {
-    return JSON.parse(contactosGuardados)
+    const contactosLeidos = JSON.parse(contactosGuardados)
+    const contactosConFotos = []
+
+    for (const contacto of contactosLeidos) {
+      const contactoClonado = { ...contacto }
+
+      for (const contactoInicial of initialContactState) {
+        if (Number(contacto.id) === Number(contactoInicial.id)) {
+          contactoClonado.foto = contactoInicial.foto
+        }
+      }
+
+      contactosConFotos.push(contactoClonado)
+    }
+
+    return contactosConFotos
   }
   return initialContactState
 }
